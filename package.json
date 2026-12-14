@@ -1,0 +1,55 @@
+{
+  "name": "dsh-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DSH slash command that runs a blind, harsh critic + breaker audit swarm of parallel subagents and drives fixes until the target is clean",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "index.js",
+    "lib/*.js",
+    "locale/*.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-commands"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "scwfyahu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scwfyahu/dsh-audit.git"
+  },
+  "homepage": "https://github.com/scwfyahu/dsh-audit#readme",
+  "bugs": {
+    "url": "https://github.com/scwfyahu/dsh-audit/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "audit",
+    "subagents",
+    "code-review",
+    "critic",
+    "breaker",
+    "ai-agents"
+  ]
+}

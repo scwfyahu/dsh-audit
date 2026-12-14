@@ -1,0 +1,15 @@
+# Audit mode: 10 critics + 10 breakers per wave; a reviewer that fails
+# retries inside its own child session (no respawn) until success or stop.
+# Host-only command; the client half gives the slash-menu row its native face.
+- insert:
+    - id: audit
+      name: 'dsh-audit'
+      config:
+        critics: 10
+        breakers: 10
+        fixFindings: 12
+        provider: spawn
+        reviewerReasoningEffort: low
+        concurrency: 10
+        rateLimitPerMinute: 30
+        reviewerMaxToolCalls: 12

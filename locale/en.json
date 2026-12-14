@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Audit",
+    "description": "Runs 50 critics and 50 breakers in parallel, retries reviewers through 429s, and drives fixes until the project is clean."
+  }
+}
